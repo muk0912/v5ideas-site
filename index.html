@@ -192,12 +192,12 @@
     }
 
     .js-ready .word.is-lit {
-      color: var(--ink-lit);
+      color: var(--cyan);
     }
 
     .js-ready .body-copy .word.is-lit,
     .js-ready .small-note .word.is-lit {
-      color: var(--ink-muted);
+      color: var(--cyan);
     }
 
     .market-note {
@@ -221,6 +221,8 @@
       border-bottom: 1px solid var(--card-border);
       background-color: var(--card-bg);
     }
+
+    .full-panel--hero { min-height: 832px; }
 
     .full-panel--plasma {
       min-height: 1040px;
@@ -557,6 +559,8 @@
         padding: 96px 20px;
       }
 
+      .full-panel--hero { min-height: 75vh; padding: 96px 20px; }
+
       .full-panel--plasma {
         min-height: 760px;
         padding: 112px 20px;
@@ -661,8 +665,13 @@
 
     <main>
       <!-- 1. Hero & Problem -->
-      <section class="screen screen-1" aria-label="Opening">
-        <h1 class="display display-opening" data-lit-onload>Building next generation cells in India.</h1>
+      <section class="full-panel full-panel--hero" aria-label="Opening">
+        <img class="panel-bg panel-bg--right" src="assets/plasma.jpg" alt="Illustration of a glowing battery electrode being processed in a plasma chamber" />
+        <div class="panel-scrim" aria-hidden="true"></div>
+        <div class="panel-inner">
+          <h1 class="display display-opening" data-lit-onload>Building next generation cells in India.</h1>
+        </div>
+        <span class="panel-label">Illustration</span>
       </section>
 
       <section class="screen screen-2" aria-label="The problem">
@@ -676,7 +685,7 @@
 
       <!-- 2. Plasma -->
       <section class="full-panel full-panel--plasma" aria-label="Plasma process">
-        <img class="panel-bg panel-bg--right" src="assets/plasma.jpg" alt="Illustration of a glowing battery electrode being processed in a plasma chamber" />
+        <img class="panel-bg panel-bg--right" src="assets/plasma2.jpg" alt="Illustration of a glowing battery electrode being processed in a plasma chamber" />
         <div class="panel-scrim" aria-hidden="true"></div>
         <div class="panel-inner">
           <div class="plasma-stack">
